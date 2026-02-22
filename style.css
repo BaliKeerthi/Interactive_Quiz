@@ -1,0 +1,109 @@
+/* ==============================
+   BODY STYLING
+   ============================== */
+
+body{
+margin:0; /* Remove default margin */
+font-family:Arial; 
+background:linear-gradient(135deg,#4f8cff,#7a5cff); 
+display:flex; 
+justify-content:center; 
+align-items:flex-start; 
+min-height:100vh; 
+padding:40px 0; 
+}
+
+/* ==============================
+   MAIN CONTAINER
+   ============================== */
+
+.container{
+background:white; /* White background */
+width:900px; /* Fixed width */
+max-width:95%; /* Responsive width */
+padding:30px; /* Inner spacing */
+border-radius:15px; /* Rounded corners */
+box-shadow:0 10px 30px rgba(0,0,0,0.2); /* Shadow effect */
+}
+
+/* Center heading */
+h1{
+text-align:center;
+}
+
+/* ==============================
+   QUIZ BUTTON GRID
+   ============================== */
+
+.quiz-grid{
+display:grid; /* Grid layout */
+grid-template-columns:repeat(auto-fit,minmax(150px,1fr)); 
+/* Responsive columns */
+
+gap:10px; /* Space between buttons */
+margin-top:20px;
+}
+
+/* Quiz selection buttons */
+.quiz-btn{
+padding:12px;
+border:none;
+background:#4f8cff; /* Blue color */
+color:white;
+border-radius:10px;
+cursor:pointer;
+font-weight:bold;
+transition:0.3s; /* Smooth animation */
+}
+
+/* Hover effect */
+.quiz-btn:hover{
+background:#2d6cdf;
+transform:scale(1.05); /* Slight zoom */
+}
+
+/* ==============================
+   QUESTION CARD
+   ============================== */
+
+.question{
+background:#f4f6ff; /* Light background */
+padding:15px;
+margin:15px 0;
+border-radius:10px;
+}
+
+/* ==============================
+   GENERAL BUTTON STYLING
+   ============================== */
+
+.btn{
+padding:10px 18px;
+margin:10px 5px;
+border:none;
+border-radius:8px;
+cursor:pointer;
+font-weight:bold;
+background:#4f8cff; /* Default blue */
+color:white;
+}
+
+/* Green button (Show Answers) */
+.secondary{
+background:#28a745;
+}
+
+/* Red button (Back) */
+.danger{
+background:#dc3545;
+}
+
+/* ==============================
+   RESULT TEXT
+   ============================== */
+
+#result{
+margin-top:15px;
+font-size:18px;
+font-weight:bold;
+}

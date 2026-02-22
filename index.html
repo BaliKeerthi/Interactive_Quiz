@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8"> <!-- Character encoding -->
+  <title>Quiz App</title> <!-- Page Title -->
+  <link rel="stylesheet" href="style.css"> <!-- External CSS file -->
+</head>
+<body>
+
+<!-- Main Container -->
+<div class="container">
+
+  <!-- Heading -->
+  <h1>Choose a Quiz</h1>
+
+  <!-- Quiz buttons will be added dynamically using JavaScript -->
+  <div id="quiz-list" class="quiz-grid"></div>
+
+  <!-- Questions will appear here after selecting quiz -->
+  <div id="quiz-container" style="display:none;"></div>
+
+  <!-- Control Buttons -->
+  <div class="buttons">
+    <!-- Submit quiz answers -->
+    <button id="submit-btn" class="btn">Submit</button>
+
+    <!-- Show correct answers -->
+    <button id="answer-btn" class="btn secondary">Show Answers</button>
+
+    <!-- Go back to quiz selection -->
+    <button id="back-btn" class="btn danger">Back</button>
+  </div>
+
+  <!-- Result / Score will be displayed here -->
+  <div id="result"></div>
+
+</div>
+
+<!-- External JavaScript file -->
+<script src="script.js"></script>
+</body>
+</html>
